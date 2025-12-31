@@ -1,0 +1,19 @@
+/* Hero and feature cards */
+.hero{background:#fafafa}
+.hero-title{font-weight:300;font-size:2.2rem}
+.feature-card{width:140px;height:100px;display:flex;align-items:center;justify-content:center;border:1px solid #e6e6e6}
+.section-title{font-weight:300;margin-bottom:1rem}
+
+@media (max-width:767px){
+  .feature-cards{flex-wrap:wrap}
+}
+
+/* Medium devices >=768 */
+@media (min-width:768px){
+  .hero-title{font-size:2.6rem}
+}
+
+/* Large devices >=1024 */
+@media (min-width:1024px){
+  .hero-title{font-size:3.0rem}
+}

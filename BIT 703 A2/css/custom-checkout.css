@@ -1,0 +1,5 @@
+/* Cart, Shipping, Payment */
+.summary-box{background:#fff}
+.checkout-steps .step{padding:8px 0;color:var(--muted)}
+.checkout-steps .step.active{font-weight:700;color:#333;border-bottom:3px solid #ddd}
+.cart-item img{width:100px;height:80px;object-fit:cover}

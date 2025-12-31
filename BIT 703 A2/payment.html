@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment Options — Aotearoa Adventure Gear</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/custom-base.css">
+  <link rel="stylesheet" href="css/custom-header.css">
+  <link rel="stylesheet" href="css/custom-checkout.css">
+  
+</head>
+
+<body>
+
+<!-- Header -->
+<header class="site-header py-3 border-bottom">
+  <div class="container d-flex align-items-center justify-content-between">
+    <div class="logo">
+      <img src="img/BIT703-A2-01-AotearoaAdventureGearLogo-Graphic-2025-04.png" alt="Aotearoa Adventure Gear Logo">
+    </div>
+
+    <nav class="nav">
+      <a class="nav-link" href="index.html">Home</a>
+      <span class="divider">|</span>
+      <a class="nav-link" href="shop.html">Shop</a>
+      <span class="divider">|</span>
+      <a class="nav-link" href="about.html">About</a>
+      <span class="divider">|</span>
+      <a class="nav-link" href="help.html">Help</a>
+    </nav>
+
+    <a class="btn btn-dark btn-sm" href="cart.html">Your Cart</a>
+  </div>
+</header>
+
+
+<main class="py-5">
+
+  <!-- Progress Tabs -->
+  <section class="mb-5">
+    <div class="container text-center">
+      <div class="row justify-content-center">
+        <div class="col-auto step-tab">1. Shopping Cart</div>
+        <div class="col-auto step-tab">2. Shipping Details</div>
+        <div class="col-auto step-tab active-step" aria-current="step">3. Payment Options</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Payment + Summary Grid -->
+  <section class="py-4">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Payment Form -->
+        <div class="col-md-7">
+          <h3 class="mb-4">Payment method</h3>
+
+          <!-- Payment Methods -->
+          <div class="card p-4 mb-4">
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" name="paymentMethod" id="creditCard" value="card" checked>
+              <label class="form-check-label" for="creditCard">Credit Card</label>
+              <div class="text-muted small">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</div>
+            </div>
+
+            <!-- Card Fields row (shown for card option) -->
+            <div id="cardFields" aria-live="polite">
+              <div class="row g-2 align-items-center mb-3">
+                <div class="col">
+                  <label class="form-label" for="cardNumber" class="visually-hidden">Card Number</label>
+                  <input type="text" id="cardNumber" class="form-control" placeholder="0000 0000 0000 0000">
+                </div>
+                <div class="col-4 col-md-2">
+                  <label class="form-label" for="cardExpiry" class="visually-hidden">Expiry</label>
+                  <input type="text" id="cardExpiry" class="form-control" placeholder="MM / YY">
+                </div>
+                <div class="col-4 col-md-2">
+                  <label class="form-label" for="cardCvc" class="visually-hidden">CVV</label>
+                  <input type="text" id="cardCvc" class="form-control" placeholder="CVV">
+                </div>
+              </div>
+              <div class="row mb-3">
+                <div class="col">
+                  <label class="form-label" for="cardName">Card Holder Name</label>
+                  <input type="text" id="cardName" class="form-control" placeholder="Card Holder Name">
+                </div>
+              </div>
+            </div>
+
+            <hr>
+
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" name="paymentMethod" id="paypal" value="paypal">
+              <label class="form-check-label" for="paypal">PayPal</label>
+              <div class="text-muted small">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</div>
+            </div>
+          </div>
+
+          <!-- Buttons -->
+          <div class="d-flex gap-3">
+            <a href="confirmation.html" id="confirmPayment" class="btn btn-dark px-4" aria-label="Confirm payment and continue">Confirm Payment</a>
+            <a href="shipping.html" class="btn btn-light px-4">Back</a>
+          </div>
+
+        </div>
+
+
+        <!-- Summary Box -->
+        <div class="col-md-5">
+          <h4 class="mb-4">Summary</h4>
+
+          <div class="card p-4">
+            <div id="paymentItems" class="mb-3"><!-- Items will render here --></div>
+
+            <hr>
+
+            <!-- Voucher toggle -->
+            <button class="btn btn-link d-flex justify-content-between align-items-center w-100 text-decoration-none px-0" type="button" id="voucherToggle" aria-expanded="false" aria-controls="voucherCollapse">
+              <span class="text-muted">Have a voucher?</span>
+              <span class="ms-2">▾</span>
+            </button>
+            <div id="voucherCollapse" style="display:none;" class="mt-2">
+              <div class="input-group mb-2">
+                <input type="text" class="form-control" id="voucherCode" placeholder="Enter code">
+                <button class="btn btn-outline-secondary" id="applyVoucher" type="button">Apply</button>
+              </div>
+              <small class="text-muted">Voucher entry is visual only for this prototype.</small>
+            </div>
+
+            <hr>
+
+            <!-- Totals populated from your cart and shipping selection -->
+
+            <div class="d-flex justify-content-between mb-2">
+              <div class="text-muted">Subtotal</div>
+              <div id="subtotalP">$600</div>
+            </div>
+
+            <div class="d-flex justify-content-between mb-2">
+              <div class="text-muted">Shipping</div>
+              <div id="shippingLabelP">FREE</div>
+            </div>
+
+            <div class="d-flex justify-content-between mb-3">
+              <div class="text-muted">Taxes</div>
+              <div id="taxesP">$13</div>
+            </div>
+
+            <div class="d-flex justify-content-between fs-5 fw-bold">
+              <div>Total</div>
+              <div id="totalP">$613</div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- Footer -->
+<footer class="py-4 border-top">
+  <div class="container text-center">
+    <nav class="d-inline-block mb-2">
+      <a href="index.html" class="nav-link d-inline px-2">Home</a>
+      <span class="divider">|</span>
+      <a href="about.html" class="nav-link d-inline px-2">About</a>
+      <span class="divider">|</span>
+      <a href="shop.html" class="nav-link d-inline px-2">Shop</a>
+      <span class="divider">|</span>
+      <a href="help.html" class="nav-link d-inline px-2">Help</a>
+    </nav>
+    <div><small>&copy; Your Company Name</small></div>
+  </div>
+</footer>
+
+<button id="toTop" class="floating-anchor" title="Back to top">↑</button>
+<script src="js/base.js"></script>
+<script src="js/payment.js"></script>
+
+</body>
+</html>

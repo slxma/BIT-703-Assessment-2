@@ -1,0 +1,19 @@
+/* Product and category visuals */
+.product-large img{height:260px;object-fit:cover}
+.category-card img{width:100%;height:120px;object-fit:cover}
+/* Medium devices >=768 */
+@media (min-width:768px){
+	.product-large img{height:320px}
+	.category-card img{height:140px}
+}
+
+/* Large devices >=1024 */
+@media (min-width:1024px){
+	.product-large img{height:360px}
+	.category-card img{height:160px}
+}
+
+/* Avatars & reviews */
+.avatar{font-size:.9rem}
+.avatar-56{width:56px;height:56px}
+.review-aside{width:80px}

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aotearoa Adventure Gear — Home</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Modular Custom CSS -->
+  <link rel="stylesheet" href="css/custom-base.css">
+  <link rel="stylesheet" href="css/custom-header.css">
+  <link rel="stylesheet" href="css/custom-hero.css">
+  <link rel="stylesheet" href="css/custom-carousel.css">
+  <link rel="stylesheet" href="css/custom-product.css">
+  <link rel="stylesheet" href="css/custom-checkout.css">
+  
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header py-3 border-bottom">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="logo">
+        <img src="img/BIT703-A2-01-AotearoaAdventureGearLogo-Graphic-2025-04.png" alt="Aotearoa Adventure Gear Logo">
+      </div>
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <span class="divider">|</span>
+        <a class="nav-link" href="shop.html">Shop</a>
+        <span class="divider">|</span>
+        <a class="nav-link" href="about.html">About</a>
+        <span class="divider">|</span>
+        <a class="nav-link" href="help.html">Help</a>
+      </nav>
+      <a class="btn btn-dark btn-sm" href="cart.html">Your Cart</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero text-center py-6 border-bottom">
+      <div class="container">
+        <h1 class="hero-title">Tagline describing your e-shop</h1>
+        <p class="lead mt-3">Curated gear for Aotearoa adventures</p>
+
+        <div class="feature-cards d-flex justify-content-center gap-3 my-4">
+          <div class="card feature-card"><img src="img/Screenshot 2025-12-20 162440.png" alt=""></div>
+          <div class="card feature-card"><img src="img/Screenshot 2025-12-20 162440.png" alt=""></div>
+          <div class="card feature-card"><img src="img/Screenshot 2025-12-20 162440.png" alt=""></div>
+        </div>
+
+        <a class="btn btn-dark" href="shop.html">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- CAROUSEL / Featured Products -->
+    <section class="py-5">
+      <div class="container">
+        <h2 class="section-title text-center">Featured Products</h2>
+
+        <div class="carousel-wrap mt-4 position-relative">
+          <button id="prevSlide" class="carousel-arrow">&lt;</button>
+          <div class="carousel-inner d-flex" id="featuredCarousel">
+            <div class="carousel-card card p-3">
+              <img src="img/Screenshot 2025-12-20 162440.png" alt="Featured product placeholder" />
+              <div class="mt-2 text-center">Product Name — $300</div>
+            </div>
+            <div class="carousel-card card p-3">
+              <img src="img/Screenshot 2025-12-20 162440.png" alt="Featured product placeholder" />
+              <div class="mt-2 text-center">Product Name — $300</div>
+            </div>
+            <div class="carousel-card card p-3">
+              <img src="img/Screenshot 2025-12-20 162440.png" alt="Featured product placeholder" />
+              <div class="mt-2 text-center">Product Name — $300</div>
+            </div>
+            <div class="carousel-card card p-3">
+              <img src="img/Screenshot 2025-12-20 162440.png" alt="Featured product placeholder" />
+              <div class="mt-2 text-center">Product Name — $300</div>
+            </div>
+            <div class="carousel-card card p-3">
+              <img src="img/Screenshot 2025-12-20 162440.png" alt="Featured product placeholder" />
+              <div class="mt-2 text-center">Product Name — $300</div>
+            </div>
+            <div class="carousel-card card p-3">
+              <img src="img/Screenshot 2025-12-20 162440.png" alt="Featured product placeholder" />
+              <div class="mt-2 text-center">Product Name — $300</div>
+            </div>
+          </div>
+          <button id="nextSlide" class="carousel-arrow">&gt;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-4 border-top border-bottom">
+      <div class="container d-flex gap-4 align-items-center">
+        <div class="flex-grow-1">
+          <h3>Newsletter</h3>
+          <p>Sign up for updates and special offers.</p>
+        </div>
+        <form id="newsletterForm" class="d-flex w-50" onsubmit="return validateNewsletter(event)">
+          <input class="form-control me-2" type="email" placeholder="Email Address" required>
+          <button class="btn btn-outline-secondary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- large left product -->
+          <div class="col-md-6">
+            <div class="card product-large p-3">
+              <img src="img/Screenshot 2025-12-20 162440.png" class="w-100" alt="">
+              <div class="mt-2 small">PRODUCT NAME<br/><strong>$300</strong></div>
+            </div>
+          </div>
+
+          <!-- small product list -->
+          <div class="col-md-6">
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="card p-3"><img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2 small">Product Name<br/><strong>$300</strong></div></div>
+              </div>
+              <div class="col-6">
+                <div class="card p-3"><img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2 small">Product Name<br/><strong>$300</strong></div></div>
+              </div>
+              <div class="col-6">
+                <div class="card p-3"><img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2 small">Product Name<br/><strong>$300</strong></div></div>
+              </div>
+              <div class="col-6">
+                <div class="card p-3"><img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2 small">Product Name<br/><strong>$300</strong></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="py-5 bg-light">
+      <div class="container text-center">
+        <h3>About Your Shop</h3>
+        <p class="muted">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4 border-top">
+    <div class="container text-center">
+      <nav class="d-inline-block mb-2">
+        <a href="index.html" class="nav-link d-inline px-2">Home</a>
+        <span class="divider">|</span>
+        <a href="about.html" class="nav-link d-inline px-2">About</a>
+        <span class="divider">|</span>
+        <a href="shop.html" class="nav-link d-inline px-2">Shop</a>
+        <span class="divider">|</span>
+        <a href="help.html" class="nav-link d-inline px-2">Help</a>
+      </nav>
+      <div><small>&copy; Your Company Name</small></div>
+    </div>
+  </footer>
+
+  <!-- Floating anchor -->
+  <button id="toTop" class="floating-anchor" title="Back to top">↑</button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/base.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/newsletter.js"></script>
+  <script src="js/jquery-validate.js"></script>
+</body>
+</html>

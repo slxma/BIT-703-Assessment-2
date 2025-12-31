@@ -1,0 +1,18 @@
+/* Featured carousel */
+.carousel-wrap{display:flex;align-items:center;gap:8px}
+.carousel-inner{overflow-x:auto;overflow-y:hidden;gap:16px;flex:1 1 0;width:100%}
+.carousel-inner{scroll-behavior:smooth}
+.carousel-inner::-webkit-scrollbar{display:none}
+.carousel-inner{ -ms-overflow-style: none; scrollbar-width: none; }
+.carousel-card{min-width:320px;max-width:33%;flex:0 0 33%;min-height:180px;display:block}
+.carousel-card img{width:100%;height:auto;display:block}
+.carousel-arrow{background:#fff;border:1px solid #ddd;padding:8px 12px;cursor:pointer}
+
+@media (max-width:767px){
+  .carousel-card{flex:0 0 100%;max-width:100%}
+}
+@media (min-width:768px) and (max-width:1023px){
+  .carousel-card{flex:0 0 50%;max-width:50%}
+}
+
+

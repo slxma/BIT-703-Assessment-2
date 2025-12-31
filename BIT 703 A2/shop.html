@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aotearoa Adventure Gear — Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/custom-base.css">
+  <link rel="stylesheet" href="css/custom-header.css">
+  <link rel="stylesheet" href="css/custom-hero.css">
+  <link rel="stylesheet" href="css/custom-product.css">
+  <link rel="stylesheet" href="css/custom-checkout.css">
+  
+</head>
+<body>
+  <header class="site-header py-3 border-bottom">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="logo">
+        <img src="img/BIT703-A2-01-AotearoaAdventureGearLogo-Graphic-2025-04.png" alt="Aotearoa Adventure Gear Logo">
+      </div>
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <span class="divider">|</span>
+        <a class="nav-link" href="shop.html">Shop</a>
+        <span class="divider">|</span>
+        <a class="nav-link" href="about.html">About</a>
+        <span class="divider">|</span>
+        <a class="nav-link" href="help.html">Help</a>
+      </nav>
+      <a class="btn btn-dark btn-sm" href="cart.html">Your Cart</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- hero + search -->
+    <section class="hero text-center py-6 border-bottom">
+      <div class="container">
+        <h1 class="hero-title">Tagline about your e-shop</h1>
+        <form class="d-flex justify-content-center mt-4" role="search" onsubmit="return false;">
+          <input class="form-control w-50 me-2" type="search" placeholder="Search…" aria-label="Search">
+          <button class="btn btn-dark">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Featured categories -->
+    <section class="py-5">
+      <div class="container text-center">
+        <h2>Featured Categories</h2>
+        <p class="muted">Short subtitle</p>
+        <div class="d-flex justify-content-center gap-3 mt-4">
+          <div class="card category-card p-4"><img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2">Category</div></div>
+          <div class="card category-card p-4"><img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2">Category</div></div>
+          <div class="card category-card p-4"><img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2">Category</div></div>
+          <div class="card category-card p-4 bg-dark text-white d-flex align-items-center justify-content-center"><div>Shop Now</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- newsletter + products -->
+    <section class="py-4 border-top border-bottom">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 d-flex align-items-center">
+            <h3>Header about your Product</h3>
+          </div>
+          <div class="col-md-8">
+            <form class="d-flex mb-3" id="shopNewsletter" onsubmit="return validateNewsletter(event)">
+              <input class="form-control me-2" type="email" placeholder="Email Address" required>
+              <button class="btn btn-outline-secondary" type="submit">Subscribe</button>
+            </form>
+
+            <div class="row g-3">
+              <!-- product cards -->
+              <div class="col-6 col-md-4">
+                <a class="card p-3 text-decoration-none text-dark" href="product.html">
+                  <img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2 small">PRODUCT NAME<br/><strong>$300</strong></div>
+                </a>
+              </div>
+              <div class="col-6 col-md-4">
+                <a class="card p-3 text-decoration-none text-dark" href="product.html">
+                  <img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2 small">PRODUCT NAME<br/><strong>$300</strong></div>
+                </a>
+              </div>
+              <div class="col-6 col-md-4">
+                <a class="card p-3 text-decoration-none text-dark" href="product.html">
+                  <img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2 small">PRODUCT NAME<br/><strong>$300</strong></div>
+                </a>
+              </div>
+              <div class="col-6 col-md-4">
+                <a class="card p-3 text-decoration-none text-dark" href="product.html">
+                  <img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2 small">PRODUCT NAME<br/><strong>$300</strong></div>
+                </a>
+              </div>
+              <div class="col-6 col-md-4">
+                <a class="card p-3 text-decoration-none text-dark" href="product.html">
+                  <img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2 small">PRODUCT NAME<br/><strong>$300</strong></div>
+                </a>
+              </div>
+              <div class="col-6 col-md-4">
+                <a class="card p-3 text-decoration-none text-dark" href="product.html">
+                  <img src="img/Screenshot 2025-12-20 162440.png" alt=""><div class="mt-2 small">PRODUCT NAME<br/><strong>$300</strong></div>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 border-top">
+    <div class="container text-center">
+      <nav class="d-inline-block mb-2">
+        <a href="index.html" class="nav-link d-inline px-2">Home</a>
+        <span class="divider">|</span>
+        <a href="about.html" class="nav-link d-inline px-2">About</a>
+        <span class="divider">|</span>
+        <a href="shop.html" class="nav-link d-inline px-2">Shop</a>
+        <span class="divider">|</span>
+        <a href="help.html" class="nav-link d-inline px-2">Help</a>
+      </nav>
+      <div><small>&copy; Your Company Name</small></div>
+    </div>
+  </footer>
+
+  <button id="toTop" class="floating-anchor" title="Back to top">↑</button>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/base.js"></script>
+  <script src="js/newsletter.js"></script>
+  <script src="js/jquery-validate.js"></script>
+</body>
+</html>

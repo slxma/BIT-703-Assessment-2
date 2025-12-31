@@ -1,0 +1,11 @@
+/* Base variables*/
+:root{ --muted:#8a8a8a; --accent:#444; }
+body{font-family:'Segoe UI', Roboto, Arial, sans-serif;color:#333;line-height:1.4}
+.muted{color:var(--muted)}
+.small{font-size:.85rem}
+.card{border:1px solid #eee}
+.py-6{padding-top:4rem;padding-bottom:4rem}
+
+/* Floating anchor button */
+.floating-anchor{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:6px;border:none;background:#333;color:#fff;display:none;align-items:center;justify-content:center;cursor:pointer}
+.floating-anchor.show{display:flex}

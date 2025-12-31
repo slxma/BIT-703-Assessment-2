@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shipping — Aotearoa Adventure Gear</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/custom-base.css">
+  <link rel="stylesheet" href="css/custom-header.css">
+  <link rel="stylesheet" href="css/custom-checkout.css">
+  
+</head>
+<body>
+  <header class="site-header py-3 border-bottom">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="logo">
+        <img src="img/BIT703-A2-01-AotearoaAdventureGearLogo-Graphic-2025-04.png" alt="Aotearoa Adventure Gear Logo">
+      </div>
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <span class="divider">|</span>
+        <a class="nav-link" href="shop.html">Shop</a>
+        <span class="divider">|</span>
+        <a class="nav-link" href="about.html">About</a>
+        <span class="divider">|</span>
+        <a class="nav-link" href="help.html">Help</a>
+      </nav>
+      <a class="btn btn-dark btn-sm" href="cart.html">Your Cart</a>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="checkout-steps mb-4">
+        <div class="d-flex justify-content-between">
+          <div class="step">1. Shopping Cart</div>
+          <div class="step active">2. Shipping Details</div>
+          <div class="step">3. Payment Options</div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-8">
+          <h3>Shipping Details</h3>
+          <hr>
+          <form id="shippingForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6"><input class="form-control" name="firstName" placeholder="First Name" required></div>
+              <div class="col-md-6"><input class="form-control" name="lastName" placeholder="Last Name" required></div>
+
+              <div class="col-12"><input class="form-control" name="address1" placeholder="Address" required></div>
+              <div class="col-12"><input class="form-control" name="address2" placeholder="Address 2"></div>
+
+              <div class="col-md-6">
+                <select class="form-select" name="country" required>
+                  <option value="">Country</option>
+                  <option>New Zealand</option>
+                  <option>Australia</option>
+                </select>
+              </div>
+
+              <div class="col-md-6"><input class="form-control" name="city" placeholder="City" required></div>
+
+              <div class="col-md-6"><input class="form-control" name="postal" placeholder="Zip/Postal Code" pattern="[A-Za-z0-9 -]{3,10}" required></div>
+              <div class="col-md-6"><input class="form-control" name="phone" placeholder="Phone Number" pattern="[0-9+ -]{7,20}" required></div>
+
+              <!-- shipping options -->
+              <div class="col-12">
+                <div class="d-flex gap-3">
+                  <label class="card p-3 flex-fill">
+                    <input type="radio" name="shippingOption" value="free" checked> Free Shipping (orders over $600)
+                    <div class="muted small">Between 2 - 5 working days</div>
+                  </label>
+                  <label class="card p-3 flex-fill">
+                    <input type="radio" name="shippingOption" value="express"> Next Day Delivery - $20
+                    <div class="muted small">24 hours from checkout</div>
+                  </label>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <button class="btn btn-dark me-2" type="submit">Next</button>
+                <button class="btn btn-light" type="button" onclick="window.location='cart.html'">Cancel</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <aside class="col-md-4">
+          <h4>Summary</h4>
+          <div class="summary-box p-3 border">
+            <div class="d-flex gap-3 align-items-center">
+              <img src="img/Screenshot 2025-12-20 162440.png" alt="" style="width:60px;height:60px;object-fit:cover;">
+              <div>PRODUCT NAME<br/><strong>$300</strong></div>
+            </div>
+            <hr>
+            <div class="d-flex justify-content-between"><div>Subtotal</div><div id="subtotalS">$600</div></div>
+            <div class="d-flex justify-content-between"><div>Shipping</div><div id="shippingLabelS">FREE</div></div>
+            <div class="d-flex justify-content-between"><div>Taxes</div><div id="taxesS">$13</div></div>
+            <hr>
+            <div class="d-flex justify-content-between h5"><div>Total</div><div id="totalS">$613</div></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-4 border-top">
+    <div class="container text-center">
+      <nav class="d-inline-block mb-2">
+        <a href="index.html" class="nav-link d-inline px-2">Home</a>
+        <span class="divider">|</span>
+        <a href="about.html" class="nav-link d-inline px-2">About</a>
+        <span class="divider">|</span>
+        <a href="shop.html" class="nav-link d-inline px-2">Shop</a>
+        <span class="divider">|</span>
+        <a href="help.html" class="nav-link d-inline px-2">Help</a>
+      </nav>
+      <div><small>&copy; Your Company Name</small></div>
+    </div>
+  </footer>
+
+  <button id="toTop" class="floating-anchor" title="Back to top">↑</button>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/base.js"></script>
+  <script src="js/shipping.js"></script>
+  <script src="js/jquery-validate.js"></script>
+</body>
+</html>
